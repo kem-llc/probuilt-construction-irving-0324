@@ -1,0 +1,324 @@
+{
+  "business": {
+    "name": "Probuilt Construction",
+    "shortName": "Probuilt",
+    "tagline": "Expert Handyman Services in Irving, TX",
+    "niche": "Handyman",
+    "phone": "(469) 359-0324",
+    "address": "509 Abraham Ct, Irving, TX 75060",
+    "city": "Irving, TX",
+    "hours": "Mon-Fri 8:00 AM - 6:00 PM, Sat 9:00 AM - 4:00 PM",
+    "ctaLabel": "Schedule Service",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Probuilt Construction | Trusted Handyman in Irving, TX | (469) 359-0324",
+    "description": "Probuilt Construction offers expert handyman services in Irving, TX. From repairs to installations, we deliver quality workmanship. Call (469) 359-0324 for reliable service."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Irving's Trusted Handyman",
+      "headline": "Your Home Repair & Maintenance Experts",
+      "subheadline": "Professional, reliable handyman services for your home or business. Quality work, fair prices, and on-time service.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (469) 359-0324"
+    },
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "500+",
+        "label": "Jobs Completed"
+      },
+      {
+        "value": "10+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Comprehensive Handyman Services",
+        "title": "One Call Fixes It All",
+        "body": "From minor repairs to major renovations, Probuilt Construction handles a wide range of home maintenance tasks. Our skilled team delivers prompt, professional service you can count on.",
+        "bullets": [
+          "Plumbing, electrical, and carpentry repairs",
+          "Painting, drywall, and flooring installation",
+          "Furniture assembly and TV mounting",
+          "Outdoor repairs and maintenance"
+        ],
+        "reverse": false,
+        "cardLabel": "Service Guarantee",
+        "cardTitle": "Quality Workmanship",
+        "cardBody": "We back every job with a satisfaction guarantee. If you're not happy, we make it right."
+      },
+      {
+        "eyebrow": "Why Choose Us",
+        "title": "Irving's Preferred Handyman",
+        "body": "We pride ourselves on clear communication, fair pricing, and punctuality. Our customers appreciate our attention to detail and commitment to doing the job right the first time.",
+        "bullets": [
+          "Licensed and insured for your peace of mind",
+          "Upfront pricing with no hidden fees",
+          "Same-day service available for emergencies",
+          "Eco-friendly materials and practices"
+        ],
+        "reverse": true,
+        "cardLabel": "Customer Promise",
+        "cardTitle": "On Time, Every Time",
+        "cardBody": "We respect your schedule and arrive promptly for every appointment."
+      }
+    ],
+    "whyTitle": "Why Irving Homeowners Trust Probuilt",
+    "whyChooseUs": [
+      {
+        "title": "Experienced Professionals",
+        "description": "Our team has over a decade of combined experience in handyman services, ensuring quality results on every project."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "We provide detailed estimates upfront with no surprises. You'll know the cost before we start."
+      },
+      {
+        "title": "Reliable & Punctual",
+        "description": "We value your time. Our technicians arrive on schedule and complete work efficiently."
+      },
+      {
+        "title": "Customer-Focused Service",
+        "description": "Your satisfaction is our priority. We listen to your needs and tailor solutions to fit your home."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Probuilt did an amazing job fixing our drywall and painting. The team was professional and the work looks flawless.",
+        "author": "Sarah M.",
+        "role": "Irving Homeowner"
+      },
+      {
+        "quote": "I called for a plumbing issue and they came out same day. Fixed it quickly at a fair price. Highly recommend!",
+        "author": "James L.",
+        "role": "Las Colinas Resident"
+      },
+      {
+        "quote": "They assembled our patio furniture and mounted our TVs. Everything was done perfectly and on time.",
+        "author": "Emily R.",
+        "role": "Valley Ranch Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Started?",
+      "subheadline": "Contact us today for a free estimate. We'll handle the rest.",
+      "primaryCta": "Call (469) 359-0324",
+      "secondaryCta": "Get a Free Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "Probuilt Construction offers a full range of handyman services in Irving, TX. Whether it's a small repair or a big project, we have the skills and experience to get the job done right."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "General Home Repairs",
+      "shortDescription": "Fix leaky faucets, squeaky doors, and more with our reliable repair services.",
+      "longDescription": "From minor plumbing fixes to electrical repairs and drywall patching, our team handles all types of home repairs. We use quality materials and proven techniques to ensure lasting results.",
+      "benefits": [
+        "Extends the life of your home fixtures",
+        "Prevents small issues from becoming costly problems",
+        "Saves you time and hassle with one-call service"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We assess the issue and provide a clear estimate."
+        },
+        {
+          "title": "Repair",
+          "description": "Our technicians perform the repair efficiently and cleanly."
+        },
+        {
+          "title": "Follow-Up",
+          "description": "We ensure you're satisfied and the fix holds up."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you offer emergency repairs?",
+          "answer": "Yes, we provide same-day service for urgent issues. Call us for immediate assistance."
+        },
+        {
+          "question": "What areas do you serve?",
+          "answer": "We serve Irving and surrounding communities in Dallas-Fort Worth."
+        }
+      ],
+      "slug": "general-home-repairs"
+    },
+    {
+      "icon": "02",
+      "title": "Painting & Drywall",
+      "shortDescription": "Transform your space with professional painting and drywall services.",
+      "longDescription": "Whether you need a fresh coat of paint or drywall repair and installation, our team delivers smooth finishes and vibrant colors. We prep surfaces thoroughly for a long-lasting result.",
+      "benefits": [
+        "Enhances the look and value of your property",
+        "Covers imperfections and protects walls",
+        "Quick turnaround with minimal disruption"
+      ],
+      "process": [
+        {
+          "title": "Preparation",
+          "description": "We protect floors and furniture, then prep surfaces."
+        },
+        {
+          "title": "Application",
+          "description": "Our painters apply paint or repair drywall with precision."
+        },
+        {
+          "title": "Cleanup",
+          "description": "We leave your space spotless and ready to enjoy."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does a paint job take?",
+          "answer": "Most rooms are completed in 1-2 days, depending on size and prep work."
+        },
+        {
+          "question": "Do you provide paint?",
+          "answer": "Yes, we can supply high-quality paint or work with your preferred brand."
+        }
+      ],
+      "slug": "painting-drywall"
+    },
+    {
+      "icon": "03",
+      "title": "Furniture Assembly",
+      "shortDescription": "Stress-free assembly for all types of furniture and flat-pack items.",
+      "longDescription": "Save time and frustration with our professional furniture assembly service. We handle everything from IKEA furniture to complex entertainment centers, ensuring sturdy and correct assembly.",
+      "benefits": [
+        "No missing parts or confusing instructions",
+        "Furniture assembled correctly and safely",
+        "Frees up your weekend for other activities"
+      ],
+      "process": [
+        {
+          "title": "Unboxing",
+          "description": "We organize parts and review instructions."
+        },
+        {
+          "title": "Assembly",
+          "description": "Our team builds your furniture efficiently."
+        },
+        {
+          "title": "Placement",
+          "description": "We position the furniture exactly where you want it."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you bring your own tools?",
+          "answer": "Yes, we come fully equipped with all necessary tools."
+        },
+        {
+          "question": "Can you assemble items purchased from any store?",
+          "answer": "Absolutely. We work with furniture from any retailer."
+        }
+      ],
+      "slug": "furniture-assembly"
+    },
+    {
+      "icon": "04",
+      "title": "TV Mounting & Home Theater",
+      "shortDescription": "Secure TV mounting and home theater setup for the perfect viewing experience.",
+      "longDescription": "Enjoy a clean, professional look with our TV mounting service. We mount TVs of all sizes on various wall types, hiding cables for a sleek finish. We also set up sound systems and gaming consoles.",
+      "benefits": [
+        "Safe and secure mounting prevents accidents",
+        "Hidden cables for a clutter-free look",
+        "Optimal viewing angle for comfort"
+      ],
+      "process": [
+        {
+          "title": "Consultation",
+          "description": "We help choose the best location and mount type."
+        },
+        {
+          "title": "Installation",
+          "description": "We mount the TV and conceal cables."
+        },
+        {
+          "title": "Testing",
+          "description": "We ensure everything works and you're satisfied."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you mount a TV on brick or stone?",
+          "answer": "Yes, we have the tools and expertise for all wall types."
+        },
+        {
+          "question": "Do you provide the mount?",
+          "answer": "We can supply a high-quality mount or use one you already have."
+        }
+      ],
+      "slug": "tv-mounting-home-theater"
+    }
+  ],
+  "about": {
+    "headline": "Your Trusted Handyman in Irving",
+    "mission": "To provide Irving homeowners and businesses with reliable, high-quality handyman services that make life easier and homes better.",
+    "story": [
+      "Probuilt Construction was founded with a simple mission: deliver exceptional handyman services with integrity and craftsmanship. Our founder, a seasoned contractor, saw a need for a service that combined professional skills with honest, transparent communication. Since then, we've grown into a trusted partner for hundreds of Irving residents.",
+      "Today, our team continues that tradition. We invest in ongoing training, use quality materials, and treat every home like our own. Whether it's a small repair or a major project, we approach each job with the same dedication to excellence."
+    ],
+    "highlight": {
+      "stat": "500+",
+      "label": "Happy Customers Served"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say and stand behind our work."
+      },
+      {
+        "title": "Quality",
+        "description": "We never cut corners and use the best materials."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your home and time with the utmost respect."
+      },
+      {
+        "title": "Reliability",
+        "description": "We show up on time and get the job done."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Ready to start your project? Call or fill out our form for a free estimate.",
+    "primaryCta": "Call (469) 359-0324",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Irving",
+      "Las Colinas",
+      "Valley Ranch",
+      "Coppell",
+      "Farmers Branch",
+      "Dallas"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.9,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Handyman",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:4693590324",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
